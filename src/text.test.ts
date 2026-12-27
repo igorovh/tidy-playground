@@ -3,6 +3,7 @@ import { slugify, titleCase, truncate, wordCount } from "./text";
 
 test("slugify", () => {
   expect(slugify("Hello, World!")).toBe("hello-world");
+  expect(slugify("Crème brûlée")).toBe("creme-brulee");
 });
 
 test("truncate", () => {
